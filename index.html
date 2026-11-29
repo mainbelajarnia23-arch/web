@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les Bimbel Kak Nia - Privat SD/MI Ke Rumah Ungaran</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&display=swap');
+    
+    body { 
+      font-family: 'Plus Jakarta Sans', sans-serif; 
+    }
+
+    /* Pattern Background Ceria untuk Anak-anak */
+    .bg-playful-pattern {
+      background-color: #fefce8;
+      background-image: radial-gradient(#fbbf24 1.2px, transparent 1.2px), radial-gradient(#38bdf8 1.2px, #fefce8 1.2px);
+      background-size: 48px 48px;
+      background-position: 0 0, 24px 24px;
+    }
+
+    /* Kartu bergaya Wobbly/Comics yang ramah anak */
+    .card-playful {
+      border-radius: 2rem;
+      border: 3px solid #000000;
+      box-shadow: 6px 6px 0px 0px #000000;
+      transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .card-playful:hover {
+      transform: translateY(-4px) rotate(-1deg);
+      box-shadow: 10px 10px 0px 0px #000000;
+    }
+
+    .btn-playful-yellow {
+      border: 3px solid #000000;
+      box-shadow: 4px 4px 0px 0px #000000;
+      transition: all 0.15s ease;
+    }
+    .btn-playful-yellow:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0px 0px #000000;
+    }
+    .btn-playful-yellow:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0px 0px #000000;
+    }
+
+    .btn-playful-green {
+      border: 3px solid #000000;
+      box-shadow: 4px 4px 0px 0px #000000;
+      transition: all 0.15s ease;
+    }
+    .btn-playful-green:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0px 0px #000000;
+    }
+    .btn-playful-green:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0px 0px #000000;
+    }
+
+    /* Animasi mengapung pelan untuk maskot / icon */
+    @keyframes float-slow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(3deg); }
+    }
+    .animate-float {
+      animation: float-slow 4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-playful-pattern text-slate-800 antialiased selection:bg-amber-300 selection:text-black">
+
+  <!-- Header / Navigation -->
+  <header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b-4 border-black px-2 py-1">
+    <div class="max-w-6xl mx-auto px-4 py-2 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 bg-amber-400 text-slate-900 rounded-2xl border-3 border-black flex items-center justify-center font-black text-2xl shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] transform -rotate-3">
+          N
+        </div>
+        <div>
+          <h1 class="font-black text-xl md:text-2xl text-slate-900 leading-none">Les Bimbel <span class="text-amber-500 underline decoration-wavy decoration-amber-300">Kak Nia</span> 🎈</h1>
+          <p class="text-xs text-slate-600 font-bold mt-1 flex items-center gap-1">
+            <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            Teman Belajar SD/MI Ke Rumah • Area Ungaran
+          </p>
+        </div>
+      </div>
+      <a href="#reservasi" class="bg-emerald-400 hover:bg-emerald-300 text-slate-900 font-black text-xs md:text-sm px-5 py-2.5 rounded-2xl btn-playful-green flex items-center gap-2">
+        <i class="fab fa-whatsapp text-xl text-emerald-950"></i>
+        <span>Daftar via WA</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-10 pb-14 md:pt-16 md:pb-24 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-7 text-left space-y-6">
+        
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-amber-300 text-slate-900 text-xs font-black border-2 border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] transform rotate-1">
+          <i class="fas fa-map-marker-alt text-rose-600 text-sm"></i> Khusus Ungaran Barat & Ungaran Timur
+        </div>
+
+        <h2 class="text-3xl md:text-5xl font-black text-slate-900 leading-tight">
+          Belajar SD/MI Jadi Seru & Mudah, <span class="bg-amber-300 px-3 py-1 rounded-2xl border-2 border-black inline-block shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] text-amber-950 transform -rotate-1">Kak Nia Datang ke Rumah! 🌟</span>
+        </h2>
+
+        <p class="text-slate-700 text-sm md:text-base leading-relaxed font-semibold bg-white/80 p-4 rounded-2xl border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+          Nggak perlu pusing antar-jemput! Kak Nia siap menemani Adik-Adik kelas 1–6 SD/MI belajar Kurikulum Merdeka atau K13 (Matematika, B. Indonesia, IPA/IPAS, Agama, Muatan Lokal, hingga bantuan PR) dengan sabar, ramah, dan tanpa stres di meja belajar rumah sendiri.
+        </p>
+        
+        <!-- Quick Stats -->
+        <div class="grid grid-cols-3 gap-3 pt-1">
+          <div class="bg-sky-200 p-3 rounded-2xl border-2 border-black text-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transform -rotate-2">
+            <span class="block text-base md:text-lg font-black text-slate-900">Kelas 1–6 SD/MI</span>
+            <span class="text-[11px] text-slate-800 font-bold">Semua Pelajaran</span>
+          </div>
+          <div class="bg-rose-200 p-3 rounded-2xl border-2 border-black text-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transform rotate-1">
+            <span class="block text-base md:text-lg font-black text-slate-900">Rp 30 Ribu</span>
+            <span class="text-[11px] text-slate-800 font-bold">2 Jam / Sesi</span>
+          </div>
+          <div class="bg-emerald-200 p-3 rounded-2xl border-2 border-black text-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transform -rotate-1">
+            <span class="block text-base md:text-lg font-black text-slate-900">Home Visit 🏡</span>
+            <span class="text-[11px] text-slate-800 font-bold">Belajar di Rumah</span>
+          </div>
+        </div>
+
+        <div class="pt-3 flex flex-col sm:flex-row gap-4">
+          <a href="#reservasi" class="bg-amber-400 hover:bg-amber-300 text-slate-900 font-black px-7 py-4 rounded-2xl btn-playful-yellow text-center transition flex items-center justify-center gap-2 text-base">
+            <span>Pilih Jadwal Belajar 📅</span>
+          </a>
+          <a href="#jangkauan" class="bg-white hover:bg-slate-100 text-slate-900 font-bold px-7 py-4 rounded-2xl border-3 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] text-center transition text-base">
+            <span>Cek Lokasi Kunjungan 📍</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Feature Card Box -->
+      <div class="md:col-span-5 relative">
+        <div class="card-playful bg-white p-6 relative z-10">
+          <div class="absolute -top-4 -right-2 bg-rose-400 text-slate-900 border-2 border-black text-[11px] font-black uppercase px-3 py-1 rounded-xl shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] transform rotate-3">
+            Hemat & Terpercaya
+          </div>
+          
+          <h3 class="font-black text-lg text-slate-900 border-b-3 border-black pb-3 flex items-center gap-2">
+            <i class="fas fa-star text-amber-400 text-xl"></i> Kenapa Asyik Belajar Bareng Kak Nia? 🌟
+          </h3>
+
+          <ul class="space-y-4 text-xs md:text-sm text-slate-700 font-medium pt-3">
+            <li class="flex items-start gap-3 bg-amber-50 p-2.5 rounded-xl border-2 border-black">
+              <i class="fas fa-smile text-amber-500 text-xl mt-0.5"></i>
+              <span><strong>Belajar Santai & Durasi 2 Jam:</strong> Waktu belajar fleksibel, dengan menunggu kesiapan belajar adik, jika adik sudah siap belajar durasi belajarnya 1 jam dan adik bebas bertanya sepuasnya di meja belajar rumah sendiri.</span>
+            </li>
+            <li class="flex items-start gap-3 bg-sky-50 p-2.5 rounded-xl border-2 border-black">
+              <i class="fas fa-book-open text-sky-500 text-xl mt-0.5"></i>
+              <span><strong>Pelajaran Lengkap & Ringan:</strong> Bimbingan Kurikulum Merdeka/K13 untuk Pelajaran Umum, Muatan Lokal, Pelajaran Agama, Koding dasar, hingga persiapan TKA/Ujian.</span>
+            </li>
+            <li class="flex items-start gap-3 bg-emerald-50 p-2.5 rounded-xl border-2 border-black">
+              <i class="fas fa-check-circle text-emerald-500 text-xl mt-0.5"></i>
+              <span><strong>PR Beres & Siap Ujian:</strong> PR harian cepat selesai serta lebih siap menghadapi PTS, PAS, TKA, dan ujian sekolah tanpa pusing.</span>
+            </li>
+            <li class="flex items-start gap-3 bg-rose-50 p-2.5 rounded-xl border-2 border-black">
+              <i class="fas fa-tags text-rose-500 text-xl mt-0.5"></i>
+              <span><strong>Diskon Hemat Paket Bulanan:</strong> Dapatkan potongan diskon khusus 10% untuk pembayaran pendaftaran paket bulanan!</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mata Pelajaran Section -->
+  <section class="py-14 bg-amber-200 border-y-4 border-black relative">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-xl mx-auto mb-10">
+        <h2 class="text-3xl md:text-4xl font-black text-slate-900 bg-white inline-block px-5 py-2 rounded-2xl border-3 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transform -rotate-1">
+          Mata Pelajaran yang Ditemani Kak Nia 📚
+        </h2>
+        <p class="text-slate-900 text-xs md:text-sm font-bold mt-3">
+          Sesuai dengan pelajaran sekolah SD/MI (Kurikulum Merdeka & K13) untuk kelas 1 sampai 6.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-6 gap-4">
+        <!-- 1. Kurikulum -->
+        <div class="card-playful bg-sky-100 p-4 text-center">
+          <div class="w-14 h-14 bg-amber-400 text-slate-900 border-2 border-black rounded-2xl mx-auto flex items-center justify-center text-2xl font-bold mb-3 shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+            <i class="fas fa-school"></i>
+          </div>
+          <h4 class="font-black text-sm md:text-base text-slate-900">Kurikulum</h4>
+          <p class="text-[11px] text-slate-700 font-semibold mt-1">Pendampingan sesuai Kurikulum Merdeka atau Kurikulum 2013 (K13).</p>
+        </div>
+
+        <!-- 2. Mata Pelajaran Umum -->
+        <div class="card-playful bg-rose-100 p-4 text-center">
+          <div class="w-14 h-14 bg-sky-400 text-slate-900 border-2 border-black rounded-2xl mx-auto flex items-center justify-center text-2xl font-bold mb-3 shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+            <i class="fas fa-book-reader"></i>
+          </div>
+          <h4 class="font-black text-sm md:text-base text-slate-900">Mata Pelajaran Umum</h4>
+          <p class="text-[11px] text-slate-700 font-semibold mt-1">Matematika, Bahasa Indonesia, IPA/IPAS, PPKn, Seni Budaya, PJOK, dll.</p>
+        </div>
+
+        <!-- 3. Muatan Lokal -->
+        <div class="card-playful bg-emerald-100 p-4 text-center">
+          <div class="w-14 h-14 bg-emerald-400 text-slate-900 border-2 border-black rounded-2xl mx-auto flex items-center justify-center text-2xl font-bold mb-3 shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+            <i class="fas fa-globe-asia"></i>
+          </div>
+          <h4 class="font-black text-sm md:text-base text-slate-900">Muatan Lokal</h4>
+          <p class="text-[11px] text-slate-700 font-semibold mt-1">Pendampingan mata pelajaran pendukung seperti Bahasa Jawa dan Bahasa Inggris.</p>
+        </div>
+
+        <!-- 4. Mata Pelajaran Agama -->
+        <div class="card-playful bg-purple-100 p-4 text-center">
+          <div class="w-14 h-14 bg-purple-400 text-slate-900 border-2 border-black rounded-2xl mx-auto flex items-center justify-center text-2xl font-bold mb-3 shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+            <i class="fas fa-mosque"></i>
+          </div>
+          <h4 class="font-black text-sm md:text-base text-slate-900">Mata Pelajaran Agama</h4>
+          <p class="text-[11px] text-slate-700 font-semibold mt-1">Pendidikan Agama Islam (PAI), BTA, Fikih, Akidah Akhlak, SKI, dll.</p>
+        </div>
+
+        <!-- 5. Tambahan -->
+        <div class="card-playful bg-amber-100 p-4 text-center col-span-1 md:col-span-1">
+          <div class="w-14 h-14 bg-rose-400 text-slate-900 border-2 border-black rounded-2xl mx-auto flex items-center justify-center text-2xl font-bold mb-3 shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+            <i class="fas fa-plus-circle"></i>
+          </div>
+          <h4 class="font-black text-sm md:text-base text-slate-900">Tambahan</h4>
+          <p class="text-[11px] text-slate-700 font-semibold mt-1">Bantuan pengerjaan PR sekolah, hingga pengenalan Koding dasar.</p>
+        </div>
+        <!-- ⭐ KODE KOTAK BARU: Fokus TKA / Ujian (Ditempatkan di sini) ⭐ -->
+        <div class="card-playful bg-orange-100 p-4 text-center">
+          <div class="w-14 h-14 bg-orange-400 text-slate-900 border-2 border-black rounded-2xl mx-auto flex items-center justify-center text-2xl font-bold mb-3 shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h4 class="font-black text-sm md:text-base text-slate-900">Fokus TKA / Ujian</h4>
+          <p class="text-[11px] text-slate-700 font-semibold mt-1">Persiapan matang menghadapi Tes Kemampuan Akademik (TKA), PTS, PAS, dan Ujian Sekolah.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Area Jangkauan Section -->
+  <section id="jangkauan" class="py-14 bg-playful-pattern">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="card-playful bg-white p-6 md:p-8">
+        <div class="text-center max-w-lg mx-auto mb-8">
+          <span class="text-xs font-black bg-amber-300 text-slate-900 px-3 py-1 rounded-lg border-2 border-black uppercase tracking-wider inline-block">Area Kunjungan Kak Nia</span>
+          <h3 class="text-2xl md:text-3xl font-black text-slate-900 mt-2">Kak Nia Siap Datang ke Rumahmu! 🏡</h3>
+          <p class="text-xs md:text-sm text-slate-700 font-semibold mt-2 leading-relaxed">
+            Kak Nia berdomisili di Ungaran dan melayani les privat langsung ke rumah Adik-Adik di wilayah utama berikut:
+          </p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-4">
+          <div class="p-4 bg-amber-100 rounded-2xl border-2 border-black flex items-start gap-3 shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+            <i class="fas fa-map-pin text-rose-600 text-xl mt-1"></i>
+            <div>
+              <h5 class="font-black text-sm text-slate-900">Kecamatan Ungaran Barat</h5>
+              <p class="text-xs text-slate-700 font-medium mt-1">Lerep, Keji, Nyatnyono, Bandarjo, Kalisidi, Ungaran, Genuk, Candirejo, Langensari, Gogik, Branjang.</p>
+            </div>
+          </div>
+
+          <div class="p-4 bg-sky-100 rounded-2xl border-2 border-black flex items-start gap-3 shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+            <i class="fas fa-map-pin text-sky-600 text-xl mt-1"></i>
+            <div>
+              <h5 class="font-black text-sm text-slate-900">Kecamatan Ungaran Timur</h5>
+              <p class="text-xs text-slate-700 font-medium mt-1">Sidomulyo, Kalirejo, Susukan, Beji, Gedanganak, Leyangan, Kalongan, Kalikayen, Mluweh, Kawengen.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 p-3.5 rounded-xl bg-emerald-300 border-2 border-black text-slate-900 text-xs font-bold text-center shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+          <i class="fas fa-check-circle mr-1 text-sm"></i> <strong>Area Utama:</strong> Bebas biaya transportasi tambahan! Kak Nia siap meluncur ke lokasi Adik.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simulasi Biaya & Form Reservasi WhatsApp -->
+  <section id="reservasi" class="py-14 bg-amber-300 border-t-4 border-black">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="text-center max-w-lg mx-auto mb-8">
+        <span class="text-xs font-black bg-white text-slate-900 px-3 py-1 rounded-xl border-2 border-black uppercase tracking-wider inline-block">Pricelist & Paket Hemat</span>
+        <h2 class="text-3xl md:text-4xl font-black text-slate-900 mt-2">Yuk, Jadwalkan Belajar Bareng Kak Nia! 📝</h2>
+        <p class="text-slate-900 text-xs md:text-sm font-bold mt-1">Ayah / Bunda cukup isi form di bawah ini untuk terhubung langsung via WhatsApp.</p>
+      </div>
+
+      <!-- Ringkasan Paket Hemat Diskon 10% -->
+      <div class="grid md:grid-cols-2 gap-4 mb-6">
+        <div class="bg-white p-5 rounded-2xl border-3 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+          <div class="flex justify-between items-center border-b-2 border-black pb-2 mb-3">
+            <h4 class="font-black text-sm text-slate-900">👤 Paket 1 Anak (Privat Standar)</h4>
+            <span class="text-[10px] bg-amber-300 font-black px-2 py-0.5 rounded-md border border-black">Rp 30rb/2jam</span>
+          </div>
+          <ul class="text-xs space-y-2 font-bold text-slate-700">
+            <div class="flex justify-between items-center bg-amber-50 p-2 rounded-xl border border-black">
+              <span>• 2x Seminggu (8x/bln):</span>
+              <span class="text-slate-900"><s class="text-slate-400 font-medium text-[11px]">Rp 240rb</s> <strong class="text-emerald-700">Rp 215.000</strong></span>
+            </div>
+            <div class="flex justify-between items-center bg-amber-50 p-2 rounded-xl border border-black">
+              <span>• 3x Seminggu (12x/bln):</span>
+              <span class="text-slate-900"><s class="text-slate-400 font-medium text-[11px]">Rp 360rb</s> <strong class="text-emerald-700">Rp 325.000</strong></span>
+            </div>
+            <div class="flex justify-between items-center bg-amber-50 p-2 rounded-xl border border-black">
+              <span>• 4x Seminggu (16x/bln):</span>
+              <span class="text-slate-900"><s class="text-slate-400 font-medium text-[11px]">Rp 480rb</s> <strong class="text-emerald-700">Rp 430.000</strong></span>
+            </div>
+          </ul>
+        </div>
+
+        <div class="bg-white p-5 rounded-2xl border-3 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+          <div class="flex justify-between items-center border-b-2 border-black pb-2 mb-3">
+            <h4 class="font-black text-sm text-slate-900">👥 Paket 2 Anak (1 Tempat)</h4>
+            <span class="text-[10px] bg-sky-300 font-black px-2 py-0.5 rounded-md border border-black">Rp 50rb/2jam</span>
+          </div>
+          <ul class="text-xs space-y-2 font-bold text-slate-700">
+            <div class="flex justify-between items-center bg-sky-50 p-2 rounded-xl border border-black">
+              <span>• 2x Seminggu (8x/bln):</span>
+              <span class="text-slate-900"><s class="text-slate-400 font-medium text-[11px]">Rp 400rb</s> <strong class="text-emerald-700">Rp 360.000</strong></span>
+            </div>
+            <div class="flex justify-between items-center bg-sky-50 p-2 rounded-xl border border-black">
+              <span>• 3x Seminggu (12x/bln):</span>
+              <span class="text-slate-900"><s class="text-slate-400 font-medium text-[11px]">Rp 600rb</s> <strong class="text-emerald-700">Rp 540.000</strong></span>
+            </div>
+            <div class="flex justify-between items-center bg-sky-50 p-2 rounded-xl border border-black">
+              <span>• 4x Seminggu (16x/bln):</span>
+              <span class="text-slate-900"><s class="text-slate-400 font-medium text-[11px]">Rp 800rb</s> <strong class="text-emerald-700">Rp 720.000</strong></span>
+            </div>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card-playful bg-white p-6 md:p-8">
+        <form id="waForm" onsubmit="sendToWhatsApp(event)" class="space-y-5">
+          <div class="grid md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-black text-slate-900 mb-1">Nama Ayah / Bunda *</label>
+              <input type="text" id="parentName" required placeholder="Contoh: Ibu Rina" class="w-full text-xs font-bold p-3 rounded-xl border-2 border-black focus:ring-2 focus:ring-amber-400 outline-none bg-amber-50/50 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+            </div>
+
+            <div>
+              <label class="block text-xs font-black text-slate-900 mb-1">Nama Lengkap Adik *</label>
+              <input type="text" id="childName" required placeholder="Contoh: Budi Pratama" class="w-full text-xs font-bold p-3 rounded-xl border-2 border-black focus:ring-2 focus:ring-amber-400 outline-none bg-amber-50/50 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-black text-slate-900 mb-1">Pilih Kelas Adik *</label>
+              <select id="childClass" required class="w-full text-xs font-bold p-3 rounded-xl border-2 border-black focus:ring-2 focus:ring-amber-400 outline-none bg-amber-50/50 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+                <option value="" disabled selected>-- Pilih Kelas --</option>
+                <option value="Kelas 1">Kelas 1</option>
+                <option value="Kelas 2">Kelas 2</option>
+                <option value="Kelas 3">Kelas 3</option>
+                <option value="Kelas 4">Kelas 4</option>
+                <option value="Kelas 5">Kelas 5</option>
+                <option value="Kelas 6">Kelas 6</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-black text-slate-900 mb-1">Tingkat Sekolah (SD / MI) *</label>
+              <select id="schoolType" required class="w-full text-xs font-bold p-3 rounded-xl border-2 border-black focus:ring-2 focus:ring-amber-400 outline-none bg-amber-50/50 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+                <option value="SD">SD (Sekolah Dasar)</option>
+                <option value="MI">MI (Madrasah Ibtidaiyah)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-black text-slate-900 mb-1">Alamat Rumah (Kecamatan & Kelurahan) *</label>
+              <input type="text" id="addressInfo" required placeholder="Contoh: Ungaran Barat, Langensari" class="w-full text-xs font-bold p-3 rounded-xl border-2 border-black focus:ring-2 focus:ring-amber-400 outline-none bg-amber-50/50 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+            </div>
+
+            <div>
+              <label class="block text-xs font-black text-slate-900 mb-1">Mau Berapa Kali Belajar Seminggu? *</label>
+              <select id="meetingFreq" onchange="calculatePrice()" class="w-full text-xs font-bold p-3 rounded-xl border-2 border-black focus:ring-2 focus:ring-amber-400 outline-none bg-amber-50/50 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+                <option value="2">2x Seminggu</option>
+                <option value="3">3x Seminggu</option>
+                <option value="4">4x Seminggu</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Opsi Tambahan Jumlah Siswa di 1 Tempat -->
+          <div class="bg-sky-50 p-4 rounded-2xl border-2 border-black">
+            <label class="flex items-center gap-3 cursor-pointer">
+              <input type="checkbox" id="extraPerson" onchange="calculatePrice()" class="w-5 h-5 accent-amber-500 rounded border-2 border-black">
+              <div>
+                <span class="block text-xs font-black text-slate-900">Belajar Berdua di 1 Tempat (Total Rp 50.000 per pertemuan)</span>
+                <span class="text-[11px] text-slate-600 font-bold">Centang jika dalam 1 tempat/rumah terdapat 2 orang anak yang diajar bersamaan.</span>
+              </div>
+            </label>
+          </div>
+
+          <div>
+            <label class="block text-xs font-black text-slate-900 mb-2">Pelajaran yang Ingin Difokuskan / Dibantu PR-nya</label>
+            <!-- Kategori Pilihan -->
+            <div class="space-y-4">
+              <label class="block text-xs font-black text-slate-900 border-b-2 border-black pb-1">1. Pilihan Kurikulum *</label>
+              <div class="grid grid-cols-2 gap-2 text-xs font-bold">
+                <label class="flex items-center gap-2 p-2.5 bg-amber-50 rounded-xl border-2 border-black cursor-pointer hover:bg-amber-100 transition">
+                  <input type="radio" name="kurikulum" value="Kurikulum Merdeka" class="w-4 h-4 accent-amber-500 border-2 border-black"> Kurikulum Merdeka
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-amber-50 rounded-xl border-2 border-black cursor-pointer hover:bg-amber-100 transition">
+                  <input type="radio" name="kurikulum" value="Kurikulum 2013" class="w-4 h-4 accent-amber-500 border-2 border-black"> Kurikulum 2013 (K13)
+                </label>
+              </div>
+
+              <label class="block text-xs font-black text-slate-900 border-b-2 border-black pb-1 pt-2">2. Pilihan Mata Pelajaran Umum</label>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs font-bold">
+                <label class="flex items-center gap-2 p-2.5 bg-sky-50 rounded-xl border-2 border-black cursor-pointer hover:bg-sky-100 transition">
+                  <input type="checkbox" name="subject" value="Matematika" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Matematika
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-sky-50 rounded-xl border-2 border-black cursor-pointer hover:bg-sky-100 transition">
+                  <input type="checkbox" name="subject" value="Bahasa Indonesia" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Bahasa Indonesia
+                </label>
+                
+                <!-- Pilihan IPA / IPS / IPAS -->
+                <div class="p-2.5 bg-sky-50 rounded-xl border-2 border-black space-y-1">
+                  <span class="block text-[11px] font-black text-slate-900">Sains & Sosial:</span>
+                  <div class="flex flex-col gap-1 text-[11px]">
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" name="subject" value="IPA" class="accent-amber-500"> IPA</label>
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" name="subject" value="IPS" class="accent-amber-500"> IPS</label>
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" name="subject" value="IPAS" class="accent-amber-500"> IPAS</label>
+                  </div>
+                </div>
+
+                <!-- Pilihan PP / PKN / PPKn -->
+                <div class="p-2.5 bg-sky-50 rounded-xl border-2 border-black space-y-1">
+                  <span class="block text-[11px] font-black text-slate-900">Kewarganegaraan:</span>
+                  <div class="flex flex-col gap-1 text-[11px]">
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" name="subject" value="PP" class="accent-amber-500"> PP</label>
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" name="subject" value="PKN" class="accent-amber-500"> PKN</label>
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" name="subject" value="PPKn" class="accent-amber-500"> PPKn</label>
+                  </div>
+                </div>
+
+                <!-- Pilihan Seni Budaya / Prakarya / SBDP -->
+                <div class="p-2.5 bg-sky-50 rounded-xl border-2 border-black space-y-1">
+                  <span class="block text-[11px] font-black text-slate-900">Seni & Prakarya:</span>
+                  <div class="flex flex-col gap-1 text-[11px]">
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" name="subject" value="Seni Budaya" class="accent-amber-500"> Seni Budaya</label>
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" name="subject" value="Prakarya" class="accent-amber-500"> Prakarya</label>
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" name="subject" value="Seni dan Budaya" class="accent-amber-500"> Seni dan Budaya</label>
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" name="subject" value="SBDP" class="accent-amber-500"> SBDP</label>
+                  </div>
+                </div>
+
+                <label class="flex items-center gap-2 p-2.5 bg-sky-50 rounded-xl border-2 border-black cursor-pointer hover:bg-sky-100 transition self-start">
+                  <input type="checkbox" name="subject" value="PJOK" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> PJOK (Penjasorkes)
+                </label>
+              </div>
+
+              <label class="block text-xs font-black text-slate-900 border-b-2 border-black pb-1 pt-2">3. Pilihan Muatan Lokal</label>
+              <div class="grid grid-cols-2 gap-2 text-xs font-bold">
+                <label class="flex items-center gap-2 p-2.5 bg-emerald-50 rounded-xl border-2 border-black cursor-pointer hover:bg-emerald-100 transition">
+                  <input type="checkbox" name="subject" value="Bahasa Jawa" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Bahasa Jawa
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-emerald-50 rounded-xl border-2 border-black cursor-pointer hover:bg-emerald-100 transition">
+                  <input type="checkbox" name="subject" value="Bahasa Inggris" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Bahasa Inggris
+                </label>
+              </div>
+
+              <label class="block text-xs font-black text-slate-900 border-b-2 border-black pb-1 pt-2">4. Pilihan Mata Pelajaran Agama</label>
+              <div class="grid grid-cols-2 md:grid-cols-3 gap-2 text-xs font-bold">
+                <label class="flex items-center gap-2 p-2.5 bg-purple-50 rounded-xl border-2 border-black cursor-pointer hover:bg-purple-100 transition">
+                  <input type="checkbox" name="subject" value="Pendidikan Agama Islam (SD)" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Pend. Agama Islam (SD)
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-purple-50 rounded-xl border-2 border-black cursor-pointer hover:bg-purple-100 transition">
+                  <input type="checkbox" name="subject" value="Baca Tulis Al-Qur'an (BTA)" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Baca Tulis Al-Qur'an (BTA)
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-purple-50 rounded-xl border-2 border-black cursor-pointer hover:bg-purple-100 transition">
+                  <input type="checkbox" name="subject" value="Al-Qur'an Hadis" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Al-Qur'an Hadis
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-purple-50 rounded-xl border-2 border-black cursor-pointer hover:bg-purple-100 transition">
+                  <input type="checkbox" name="subject" value="Akidah Akhlak" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Akidah Akhlak
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-purple-50 rounded-xl border-2 border-black cursor-pointer hover:bg-purple-100 transition">
+                  <input type="checkbox" name="subject" value="Fikih" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Fikih
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-purple-50 rounded-xl border-2 border-black cursor-pointer hover:bg-purple-100 transition">
+                  <input type="checkbox" name="subject" value="Sejarah Kebudayaan Islam (SKI)" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> SKI
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-purple-50 rounded-xl border-2 border-black cursor-pointer hover:bg-purple-100 transition">
+                  <input type="checkbox" name="subject" value="Bahasa Arab" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Bahasa Arab
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-purple-50 rounded-xl border-2 border-black cursor-pointer hover:bg-purple-100 transition">
+                  <input type="checkbox" name="subject" value="Ke-NU-an / Aswaja" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Ke-NU-an / Aswaja
+                </label>
+              </div>
+
+              <label class="block text-xs font-black text-slate-900 border-b-2 border-black pb-1 pt-2">5. Pilihan Tambahan & Bantuan PR</label>
+              <div class="grid grid-cols-2 md:grid-cols-3 gap-2 text-xs font-bold">
+                <label class="flex items-center gap-2 p-2.5 bg-rose-50 rounded-xl border-2 border-black cursor-pointer hover:bg-rose-100 transition">
+                  <input type="checkbox" name="subject" value="Koding" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Koding
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-rose-50 rounded-xl border-2 border-black cursor-pointer hover:bg-rose-100 transition">
+                  <input type="checkbox" name="subject" value="Bantuan PR Sekolah" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Bantuan PR Sekolah
+                </label>
+                <label class="flex items-center gap-2 p-2.5 bg-rose-50 rounded-xl border-2 border-black cursor-pointer hover:bg-rose-100 transition">
+                  <input type="checkbox" name="subject" value="Fokus TKA / Persiapan Ujian" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Fokus TKA / Persiapan Ujian
+                </label>
+              </div>
+
+              <!-- 6. Pilihan lain untuk Diskusikan lanjut dengan Tutor -->
+              <label class="block text-xs font-black text-slate-900 border-b-2 border-black pb-1 pt-2">6. Pilihan lain</label>
+              <div class="grid grid-cols-1 gap-2 text-xs font-bold">
+                <label class="flex items-center gap-2 p-2.5 bg-rose-50 rounded-xl border-2 border-black cursor-pointer hover:bg-rose-100 transition">
+                  <input type="checkbox" name="subject" value="Diskusikan Lebih Lanjut dengan Tutor" class="w-4 h-4 accent-amber-500 rounded border-2 border-black"> Diskusikan Lebih Lanjut dengan Tutor
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Total Calculation Display -->
+          <div class="bg-amber-100 p-4 rounded-2xl border-3 border-black space-y-2 shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]">
+            <div class="flex justify-between items-center border-b border-black/20 pb-2">
+              <span class="text-xs text-slate-800 font-black">Estimasi Mingguan:</span>
+              <span id="weeklyPrice" class="text-base font-black text-slate-900">Rp 60.000 / minggu</span>
+            </div>
+            <div class="flex justify-between items-center pt-1">
+              <div>
+                <span class="block text-xs text-emerald-900 font-black flex items-center gap-1">
+                  <i class="fas fa-tag text-emerald-600"></i> Paket Hemat Bulanan (Diskon 10%):
+                </span>
+                <span id="monthlyNormal" class="text-[11px] text-slate-500 font-bold line-through">Rp 240.000 / bulan</span>
+              </div>
+              <div class="text-right">
+                <span id="monthlyDiscounted" class="text-2xl font-black text-emerald-700">Rp 215.000</span>
+                <span class="block text-[10px] text-slate-600 font-bold">/ bulan (4 minggu)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="w-full bg-emerald-400 hover:bg-emerald-300 text-slate-900 font-black py-4 px-6 rounded-2xl btn-playful-green flex items-center justify-center gap-2 text-base">
+            <i class="fab fa-whatsapp text-2xl text-emerald-950"></i>
+            <span>Kirim Pendaftaran ke WA Kak Nia (089616303842)</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-10 text-center text-xs border-t-4 border-black">
+    <div class="max-w-6xl mx-auto px-4 space-y-3">
+      <p class="font-black text-amber-400 text-base">Les Bimbel Kak Nia — Teman Belajar SD/MI Ke Rumah 🎈</p>
+      <p class="font-medium text-slate-300">Melayani Kunjungan Area Kecamatan Ungaran Barat & Ungaran Timur, Kab. Semarang</p>
+      <p class="text-slate-400 font-bold">WhatsApp Kak Nia: <a href="https://wa.me/6289616303842" class="text-emerald-400 font-extrabold hover:underline">089616303842</a></p>
+      <p class="pt-3 text-slate-500 font-semibold">&copy; Les Bimbel Kak Nia. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript Logics -->
+  <script>
+    // Tabel Pemetaan Harga Diskon 10% Bulanan
+    const pricingTable = {
+      1: { // 1 Anak
+        2: { weekly: 60000, normalMonthly: 240000, discountedMonthly: 215000 },
+        3: { weekly: 90000, normalMonthly: 360000, discountedMonthly: 325000 },
+        4: { weekly: 120000, normalMonthly: 480000, discountedMonthly: 430000 }
+      },
+      2: { // 2 Anak
+        2: { weekly: 100000, normalMonthly: 400000, discountedMonthly: 360000 },
+        3: { weekly: 150000, normalMonthly: 600000, discountedMonthly: 540000 },
+        4: { weekly: 200000, normalMonthly: 800000, discountedMonthly: 720000 }
+      }
+    };
+
+    function calculatePrice() {
+      const freq = parseInt(document.getElementById('meetingFreq').value);
+      const isExtraPerson = document.getElementById('extraPerson').checked;
+      const childCount = isExtraPerson ? 2 : 1;
+
+      const priceData = pricingTable[childCount][freq];
+
+      document.getElementById('weeklyPrice').innerText = 'Rp ' + priceData.weekly.toLocaleString('id-ID') + ' / minggu';
+      document.getElementById('monthlyNormal').innerText = 'Rp ' + priceData.normalMonthly.toLocaleString('id-ID') + ' / bulan';
+      document.getElementById('monthlyDiscounted').innerText = 'Rp ' + priceData.discountedMonthly.toLocaleString('id-ID');
+    }
+
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+      
+      // 1. Ambil nilai input dari form
+      const parentName = document.getElementById('parentName').value;
+      const childName = document.getElementById('childName').value;
+      const childClass = document.getElementById('childClass').value;
+      const schoolType = document.getElementById('schoolType').value;
+      const addressInfo = document.getElementById('addressInfo').value;
+      const freq = parseInt(document.getElementById('meetingFreq').value);
+      const isExtraPerson = document.getElementById('extraPerson').checked;
+      
+      const childCount = isExtraPerson ? 2 : 1;
+      const priceData = pricingTable[childCount][freq];
+      
+      // Combine informasi anak (Nama, Kelas, dan Tingkat Sekolah)
+      const childInfo = `${childName} (${childClass} ${schoolType})`;
+      
+      // 2. Ambil nilai Kurikulum
+      const selectedKurikulum = document.querySelector('input[name="kurikulum"]:checked') 
+        ? document.querySelector('input[name="kurikulum"]:checked').value 
+        : '-';
+
+      // 3. Ambil daftar mata pelajaran yang dicentang
+      const subjects = [];
+      document.querySelectorAll('input[name="subject"]:checked').forEach((checkbox) => {
+        subjects.push(checkbox.value);
+      });
+      
+      const subjectsText = subjects.length > 0 ? subjects.join(', ') : 'Belum dipilih';
+      const jenisPeserta = isExtraPerson ? '2 Orang (Berdua di 1 Tempat)' : '1 Orang (Privat Standar)';
+
+      // 4. Rangkai isi pesan teks WhatsApp
+      const message = `Halo Kak Nia, saya ingin mendaftar Les Privat Bimbel Kak Nia:\n\n` +
+        `• *Nama Ayah/Bunda:* ${parentName}\n` +
+        `• *Nama & Kelas Anak:* ${childInfo}\n` +
+        `• *Jenis Peserta:* ${jenisPeserta}\n` +
+        `• *Kurikulum:* ${selectedKurikulum}\n` +
+        `• *Lokasi/Alamat:* ${addressInfo}\n` +
+        `• *Pelajaran/Fokus:* ${subjectsText}\n` +
+        `• *Paket Pertemuan:* ${freq}x per minggu (Durasi 2 jam/pertemuan)\n` +
+        `• *Estimasi Biaya Mingguan:* Rp ${priceData.weekly.toLocaleString('id-ID')} / minggu\n` +
+        `• *Paket Hemat Bulanan (Diskon 10%):* Rp ${priceData.discountedMonthly.toLocaleString('id-ID')} / bulan\n\n` +
+        `Mohon informasi jadwal hari & jam kunjungan yang tersedia. Terima kasih Kak Nia!`;
+
+      // 5. Encode URL & Buka WhatsApp
+      const encodedMessage = encodeURIComponent(message);
+      const waNumber = '6289616303842';
+      
+      window.open(`https://wa.me/${waNumber}?text=${encodedMessage}`, '_blank');
+    }
+
+    // Jalankan kalkulasi saat halaman selesai dimuat
+    document.addEventListener('DOMContentLoaded', calculatePrice);
+  </script>
+
+</body>
+</html>
